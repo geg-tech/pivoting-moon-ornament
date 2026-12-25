@@ -23,7 +23,8 @@ this project is a merge between day 1 and day 6 of hack club advent, combining t
 * the parts BOM can be found in the production folder under bom.csv!
 * but heres a simplified bom and estimated cost just in case :>
 <br/>
-* $7.30 for the pcb alone ($3.30 for standard global shipping, $4.00 for pcb)
+* $7.30 for the pcb alone ($3.30 for standard global shipping, $4.00 for pcb) <br/>
+
 | name                     | price per  | amount | value/part number |
 | :----------------------- | :--------: | -----: | ----------------- |
 | coin battery cell holder |   $0.48    |      2 | Battery_Cell      |
