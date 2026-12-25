@@ -9,6 +9,8 @@ this ornament is made up of a 3d printed "frame", two free-spinning mounts, and 
 this project is a merge between day 1 and day 6 of hack club advent, combining the 3d printed snowflake ornament idea and a pcb LED ornament. i was mainly inspired by my mechanism during day 1 and using a print in place mechanism to make the snowflake in the center spin in the ornament, which led to me making this idea of a spinning center
 * also partially inspired by those weird spinning keychains with pennies you see at gas stations
 
+the circuit is a combination of a CD4017 chaser circuit and an inverter circuit (using a nand gate because style points!!!) i wanted to do something more unique with my pcb, while also not going into microcontrollers, which led to me picking logic gates as my other addition to this project. the 555 timer is also not adjustable!!! i used digikey's handy 555 timer calculator to figure out my desired timing and fixed it in place with my capacitor and resistor values
+
 ## CAD
 ![exploded view!! oh no!!](https://github.com/geg-tech/pivoting-moon-ornament/blob/main/images%20n%20assets/3d%20cad%20exploded.png?raw=true)
 ![the same pic as tje first one, the cad view](https://github.com/geg-tech/pivoting-moon-ornament/blob/main/images%20n%20assets/screenie.png?raw=true)
