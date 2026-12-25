@@ -10,13 +10,15 @@ this project is a merge between day 1 and day 6 of hack club advent, combining t
 * also partially inspired by those weird spinning keychains with pennies you see at gas stations
 
 ## CAD
-
+![exploded view!! oh no!!](https://github.com/geg-tech/pivoting-moon-ornament/blob/main/images%20n%20assets/3d%20cad%20exploded.png?raw=true)
+![the same pic as tje first one, the cad view](https://github.com/geg-tech/pivoting-moon-ornament/blob/main/images%20n%20assets/screenie.png?raw=true)
 ## Schematic
-
+![pcb schematic](https://github.com/geg-tech/pivoting-moon-ornament/blob/main/images%20n%20assets/schem.png?raw=true)
 ## PCB
-
-## 3D Views
-
+![pcb editor view](https://github.com/geg-tech/pivoting-moon-ornament/blob/main/images%20n%20assets/pcb.png?raw=true)
+## 3D Views (pcb)
+![front view](https://github.com/geg-tech/pivoting-moon-ornament/blob/main/images%20n%20assets/3d%20front.png?raw=true)
+![back view](https://github.com/geg-tech/pivoting-moon-ornament/blob/main/images%20n%20assets/3d%20back.png?raw=true)
 ## BOM
 * the parts BOM can be found in the production folder under bom.csv!
 * but heres a simplified bom and estimated cost just in case :>
