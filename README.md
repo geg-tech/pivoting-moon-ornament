@@ -25,19 +25,20 @@ this project is a merge between day 1 and day 6 of hack club advent, combining t
 <br/>
 * $7.30 for the pcb alone ($3.30 for standard global shipping, $4.00 for pcb) <br/>
 
-| name                     | price per  | amount | value/part number |
-| :----------------------- | :--------: | -----: | ----------------- |
-| coin battery cell holder |   $0.48    |      2 | Battery_Cell      |
-| 1uf capacitor            |   $1.49    |      1 | 1uf               |
-| 50uf polarized capacitor |   $0.39    |      1 | 50uf              |
-| 1206 yellow LEDs         |   $0.02    |     16 | LED               |
-| 1k resistor              |   $0.10    |      1 | 1k                |
-| 50k resistor             |   $0.10    |      1 | 50k               |
-| 220 resistor             |   $0.10    |      2 | 220               |
-| 555 timer                |   $0.31    |      1 | NE555P            |
-| cd4017 IC                |   $1.39    |      1 | 4017              |
-| Quad Nand Gate IC        |   $2.86    |      1 | SN7400N           |
-| ornament shell 1         | 3d printed |      1 |                   |
-| ornament shell 2         | 3d printed |      1 |                   |
-| spinning pcb mount       | 3d printed |      2 |                   |
-| PCB                      |   $7.30    |      1 |                   |
+| name                     | price per  | amount |
+| :----------------------- | :--------: | -----: |
+| coin battery cell holder |   $0.48    |      2 |
+| 1uf capacitor            |   $1.49    |      1 |
+| 50uf polarized capacitor |   $0.39    |      1 |
+| 1206 yellow LEDs         |   $0.02    |     16 |
+| 1k resistor              |   $0.10    |      1 |
+| 50k resistor             |   $0.10    |      1 |
+| 220 resistor             |   $0.10    |      2 |
+| 555 timer                |   $0.31    |      1 |
+| cd4017 IC                |   $1.39    |      1 |
+| Quad Nand Gate IC        |   $2.86    |      1 |
+| ornament shell 1         | 3d printed |      1 |
+| ornament shell 2         | 3d printed |      1 |
+| spinning pcb mount       | 3d printed |      2 |
+| PCB                      |   $7.30    |      1 |
+
